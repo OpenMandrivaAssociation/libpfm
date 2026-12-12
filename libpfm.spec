@@ -19,6 +19,7 @@ BuildRequires: python
 BuildRequires: pkgconfig(python3)
 BuildRequires: python%{py_ver}dist(setuptools)
 BuildRequires: swig
+BuildRequires: make
 
 %description
 libpfm is a library to help encode events for use with operating system
