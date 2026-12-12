@@ -100,3 +100,4 @@ cp -a python/build/lib.linux-*/perfmon/ %{buildroot}%{python_sitearch}/
 
 %files -n python-%{name}
 %{python_sitearch}/perfmon
+%{python_sitearch}/perfmon*.egg-info
