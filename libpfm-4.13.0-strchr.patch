@@ -1,0 +1,11 @@
+--- libpfm-4.13.0/tests/validate_x86.c.orig	2023-03-28 00:00:00.000000000 +0100
++++ libpfm-4.13.0/tests/validate_x86.c	2026-12-13 02:40:00.000000000 +0100
+@@ -8018,7 +8018,7 @@
+ check_pmu_supported(const char *evt)
+ {
+ 	pfm_pmu_info_t info;
+-	char *p;
++	const char *p;
+ 	int ret;
+ 	pfm_pmu_t i;
+ 

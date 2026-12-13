@@ -8,9 +8,11 @@
 
 Name: libpfm
 Version: 4.13.0
-Release: 2
+Release: 3
 Source0: http://sourceforge.net/projects/perfmon2/files/libpfm4/%{name}-%{version}.tar.gz
 Patch0: libpfm-4.13.0-clang16.patch
+# strchr() on a const string returns const char *.
+Patch1: libpfm-4.13.0-strchr.patch
 Summary: Library to encode performance events for use by perf
 URL: https://perfmon2.sourceforge.net/
 License: MIT
